@@ -48,7 +48,7 @@ The project is assessed using 2 internally assessed Achievement Standards:
 
 Continue with projects and prepare for two externals:
 
-The externals (quick reminder 2 times 3 credits), is a DCAT (digital test at school and held at the start of Term 4.). My experience is that students can do this very successfully. The topic we are doing is yest to be decided. The external that you do about your project is very straightforward - I will cover this in just one lesson before the end of term.
+The externals (quick reminder 2 times 3 credits), is an external exam held at the end of the year. The topic we are doing is yest to be decided. The external that you do about your project is very straightforward - I will cover this in just one lesson before the end of term.
 
 ## Term 4 Overview
 
