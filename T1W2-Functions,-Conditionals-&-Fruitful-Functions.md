@@ -4,12 +4,13 @@ You should remember that functions execute a block of code, for example:
 
 `def draw_a_circle()`
 
-[Chapter 4](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-4-exercises) has a series of exercises to help you revise functions.
+[Chapter 4](https://learnpythontherightway.com/chapter/chapter-4.html) has a series of [exercises](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-4-exercises), to help you revise functions.
 Conditionals - if and else's should also be very familiar to you.
 
-[Chapter 5](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-5-exercises) has a series of exercises to help you revise these essential parts of programming.
 
-[Chapter 6](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-6-exercises) continues the work on functions by including return values and unit testing.
+[Chapter 5](https://learnpythontherightway.com/chapter/chapter-5.html) has a series of [exercises](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-5-exercises) to help you revise these essential parts of programming.
+
+[Chapter 6](https://learnpythontherightway.com/chapter/chapter-6.html) continues the work on functions by including [return values and unit testing.](https://github.com/tstorrnetnz/teaching2025/wiki/T1W2-Functions,-Conditionals-&-Fruitful-Functions#chapter-6-exercises)
 
 ## Chapter 4 Exercises
 
