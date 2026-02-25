@@ -36,7 +36,7 @@ This course requires certain free software to be installed on the computers that
 
 [Visual Studio Code](https://code.visualstudio.com/)
 
-These are officially supported on both Windows and Mac (as well as Linux). Chromebooks are unofficially supported by using the Linux version - see [here - from 2020](https://code.visualstudio.com/blogs/2020/12/03/chromebook-get-started) and [here - 2025](https://www.zdatatech.com/blog/how-to-install-vs-code-on-chromebook)
+These are officially supported on both Windows and Mac (as well as Linux). Chromebooks are unofficially supported by using the Linux version - see [here - from 2020](https://code.visualstudio.com/blogs/2020/12/03/chromebook-get-started) and [here - 2025](https://www.zdatatech.com/blog/how-to-install-vs-code-on-chromebook). I believe Git is pre-installed within the linux environment of a Chromebook.
 
 ## Term 2 Overview
 Python GUI's
