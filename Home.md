@@ -28,6 +28,13 @@ Python Revision
 
 [Otago University L3 Python Workbook - PDF Download](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Year13PythonNov2013.pdf)
 
+## Software that needs to be installed
+
+This course requires certain free software to be installed on the computers that you use for completing the work. These include:
+
+[Git](https://git-scm.com/)
+
+[Visual Studio Code](https://code.visualstudio.com/)
 
 ## Term 2 Overview
 Python GUI's
