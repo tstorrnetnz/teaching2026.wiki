@@ -9,7 +9,7 @@ The problems for you to do this week [can be found below](https://github.com/tst
 
 I have reduced the number of questions to essential ones only.
 
-The reading and problems should be completed in our Runstone Academy course [netnz_thinkcspy_winter26](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/index.html#)
+The reading and problems (assignment) should be completed in our Runstone Academy course [netnz_thinkcspy_winter26](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/index.html#)
 
 ## Chapter 7 Exercises
 
