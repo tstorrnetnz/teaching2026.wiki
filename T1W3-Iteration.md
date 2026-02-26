@@ -5,14 +5,11 @@ You should be familiar with two types of loops, for and while.
 By the way, iteration means to perform something again and again.
 
 ## For you to do
-The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W3-Iteration#chapter-7-exercises) and the supporting material in [Chapter 7 ](https://learnpythontherightway.com/chapter/chapter-7.html) will help you revise iteration.
+The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W3-Iteration#chapter-7-exercises) and the supporting material in [Chapter 7(PDF) or 8 (website) ](https://runestone.academy/ns/books/published/thinkcspy/MoreAboutIteration/toctree.html) will help you revise iteration.
 
 I have reduced the number of questions to essential ones only.
 
-Here are the examples that I used in teaching:
-
-1. [Example of for and while loops including unit tests](https://www.pythonanywhere.com/user/tstorr/shares/b22fca8bbc514f8e9bdd91ce82893b92/)
-1. [Example of while loop used for input testing](https://www.pythonanywhere.com/user/tstorr/shares/beed2f035bc448409abcbfba392fcfb1/)
+The reading and problems should be commpleted in our runstone academy course [netnz_thinkcspy_winter26](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/index.html#)
 
 ## Chapter 7 Exercises
 
