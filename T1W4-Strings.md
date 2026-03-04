@@ -15,3 +15,5 @@ Use either the
 1. [Complete Table of Contents](https://docs.python.org/3/contents.html)
 
 To navigate.
+
+You should be able to find the page that describes [all the methods to use with Strings](https://docs.python.org/3/library/stdtypes.html#index-32)
