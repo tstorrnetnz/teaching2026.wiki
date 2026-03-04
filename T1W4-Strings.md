@@ -10,3 +10,8 @@ Do the problems in the assignment within our Runestone course.
 Python Documentation
 
 Now is a suitable time to look at the [Official documentation for Python](https://docs.python.org/3/).
+Use either the 
+1. [General Index](https://docs.python.org/3/genindex.html)
+1. [Complete Table of Contents](https://docs.python.org/3/contents.html)
+
+To navigate.
