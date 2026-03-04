@@ -2,10 +2,10 @@
 Strings should be familiar to you - text in all it's various forms.
 
 Manipulating strings is an essential part of programming - for example turning an input into lowercase (so that you do not have to worry about capitals messing things up) or splitting a string and replacing some parts. Fortunately Python has lots of in-built way that you can use to make these changes.
-## Chapter 8 excercises:
-Chapter 8's problems are quite fun - below are 13 problems on Strings. You will need to use [the supporting chapter to help you.](https://learnpythontherightway.com/chapter/chapter-8.html)
+## Chapter 8 exercises (Chapter 9 in Runestone):
+Chapter 8/9's problems are quite fun - below are 13 problems on Strings. You will need to use [the supporting chapter to help you.](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Strings/toctree.html)
 
-I suggest you create a single file containing the test scaffolding from our previous chapters, and put all functions that require tests into that file.
+Do the problems in the assignment within our Runestone course. You can preview them below.
 
 
 1. What is the result of each of the following:
