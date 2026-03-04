@@ -5,7 +5,7 @@ Manipulating strings is an essential part of programming - for example turning a
 ## Chapter 8 exercises (Chapter 9 in Runestone):
 Chapter 8/9's problems are quite fun - linked below are problems on Strings. You will need to use [the supporting chapter to help you.](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Strings/toctree.html)
 
-Do the problems in the assignment within our Runestone course.[The reading comes first - then scroll down for the problems](https://runestone.academy/assignment/student/doAssignment?assignment_id=264521).
+Do the problems in the assignment within our Runestone course. [The reading comes first - then scroll down for the problems](https://runestone.academy/assignment/student/doAssignment?assignment_id=264521).
 
 Python Documentation
 
