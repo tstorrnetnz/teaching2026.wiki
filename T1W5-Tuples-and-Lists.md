@@ -12,7 +12,7 @@ car = ("Toyota", "Camry", "US9401", 1995, 302335, "silver", 1998)
 
 ## For you to do:
 
-The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists#chapter-11-excercises) and the supporting material in [Chapter 9 ](https://learnpythontherightway.com/chapter/chapter-9.html)will help you revise tuples. Note that some of them do need you to have read [Chapter 11](https://learnpythontherightway.com/chapter/chapter-11.html), especially where the problems relate to how Python uses memory.
+The problems for you to do this week [can be found below](https://github.com/tstorrnetnz/teaching2025/wiki/T1W5%E2%80%90Tuples%E2%80%90and%E2%80%90Lists#chapter-11-excercises) and the supporting material in [Chapter 11 - Runestone ](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Lists/toctree.html) or chapter 9 of the PDF will help you revise tuples. Note that some of them do need you to have read [Chapter 11](https://learnpythontherightway.com/chapter/chapter-11.html), especially where the problems relate to how Python uses memory.
 
 ## Chapter 11 excercises:
 
