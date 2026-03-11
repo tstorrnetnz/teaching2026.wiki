@@ -12,8 +12,8 @@ car = ("Toyota", "Camry", "US9401", 1995, 302335, "silver", 1998)
 
 ## For you to do:
 
-The problems for you to do this week [can be found on Runestone](https://runestone.academy/assignment/student/doAssignment?assignment_id=264535) and the supporting material in [Chapter 10 - Runestone ](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Lists/toctree.html) or chapter 9 of the PDF will help you revise tuples. Note that some of them do need you to have read [Chapter 11](https://learnpythontherightway.com/chapter/chapter-11.html), especially where the problems relate to how Python uses memory.
+The problems for you to do this week [can be found on Runestone](https://runestone.academy/assignment/student/doAssignment?assignment_id=264535) and the supporting material in [Chapter 10 - Runestone ](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Lists/toctree.html) or chapter 9 of the PDF will help you revise tuples and lists.
 
-## Chapter 11 exercises - see [Runestone Tuples & Lists Exercises](https://runestone.academy/assignment/student/doAssignment?assignment_id=264535):
+## Chapter 10 exercises - see [Runestone Tuples & Lists Exercises](https://runestone.academy/assignment/student/doAssignment?assignment_id=264535): The assignment includes reading as well as problems.
 
 
