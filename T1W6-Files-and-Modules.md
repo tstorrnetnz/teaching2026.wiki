@@ -23,42 +23,7 @@ You can import lots of pre-made modules or even build one yourself. In our case,
 
 ## For You To Do:
 
-1. Complete the problems for chapters 12 and 13 below
-## Chapter 12 exercises:
-1. Open help for the calendar module.
-    1. Try the following:
-        ```
-        import calendar
-        cal = calendar.TextCalendar()      # Create an instance
-        cal.pryear(2012)                   # What happens here?
-        ```
-    1. Observe that the week starts on Monday. An adventurous CompSci student believes that it is better mental chunking to have his week start on Thursday, because then there are only two working days to the weekend, and every week has a break in the middle. Read the documentation for TextCalendar, and see how you can help him print a calendar that suits his needs.
-    1. Find a function to print just the month in which your birthday occurs this year.
-    1. Try this:
-        ```
-        d = calendar.LocaleTextCalendar(6, "SPANISH")     
-        d.pryear(2012)   
-
-        ```
-        Try a few other languages, including one that doesn't work, and see what happens.
-
-    1. Experiment with calendar.isleap. What does it expect as an argument? What does it return as a result? What kind of a function is this?
-
-        Make detailed notes about what you learned from these exercises.
-
-    1. Open help for the `math` module.
-
-    How many functions are in the `math` module?
-    What does `math.ceil` do? What about `math.floor`? (hint: both `floor` and `ceil` expect floating point arguments.)
-    Describe how we have been computing the same value as `math.sqrt` without using the math module.
-    What are the two data constants in the math module?
-
-## Chapter 13 exercises:
-
-
-1. Write a program that reads a file and writes out a new file with the lines in reversed order (i.e. the first line in the old file becomes the last one in the new file.)
-1. Write a program that reads a file and prints only those lines that contain the substring `snake`.
-1. Write a program that reads a text file and produces an output file which is a copy of the file, except the first five columns of each line contain a four digit line number, followed by a space. Start numbering the first line in the output file at 1. Ensure that every line number is formatted to the same width in the output file. Use one of your Python programs as test data for this exercise: your output should be a printed and numbered listing of the Python program.
-1. Write a program that undoes the numbering of the previous exercise: it should read a file with numbered lines and produce another file without line numbers.
-
-
+1. Complete the problems for chapters 5 and 11 that can be found here: [Files and Modules Assignment - including reading](https://runestone.academy/assignment/student/doAssignment?assignment_id=265534).
+1. Using Visual Studio Code - that you should have installed on your computer, create a new workspace, create in it a text file of 10 names, "names.txt", separate by commas and write function that opens the file and prints out the names.
+1. As above but write code that writes the names of 5 animals to a file called "animals.txt"
+1. Finally write code that adds 3 more names to the names.txt file.
