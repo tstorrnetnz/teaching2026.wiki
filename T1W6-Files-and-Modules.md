@@ -3,7 +3,7 @@ Reading files and writing to files is essential for most programs - it is how da
 
 For you to do:
 
-1. The chapter in Learn Python The Right Way that covers files, [Chapter 13](https://learnpythontherightway.com/chapter/chapter-13.html) is the simplest most readable introduction that I have seen - please read it all. It also includes accessing files from the internet.
+1. The chapter in Runestone that covers files, [Chapter 11](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/Files/toctree.html) is the simplest most readable introduction that I have seen - please read it all. It also includes accessing files from the internet.NB this is Chapter 11 in the pdf.
 
 
 # Modules
