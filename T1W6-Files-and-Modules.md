@@ -7,7 +7,7 @@ For you to do:
 
 
 # Modules
-You should now be (more or less) familiar with the import statement that we sometimes use at the start of a program e.g. [Chapter 120(https://learnpythontherightway.com/chapter/chapter-12.html) has a great overview of this. Read through it before you attempt the problems below.
+You should now be (more or less) familiar with the import statement that we sometimes use at the start of a program e.g. [Chapter 5](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/PythonModules/Therandommodule.html) has a great overview of this. Read through 5.4 - 5.6 before you attempt the problems below.
 
 `import string`
 
