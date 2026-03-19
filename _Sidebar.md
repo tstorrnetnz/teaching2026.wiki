@@ -13,3 +13,5 @@
 [T1W5 Tuples & Lists](https://github.com/tstorrnetnz/teaching2026/wiki/T1W5-Tuples-and-Lists)
 
 [T1W6 Files & Modules](https://github.com/tstorrnetnz/teaching2026/wiki/T1W6-Files-and-Modules)
+
+[T1W7 Classes & Objects](https://github.com/tstorrnetnz/teaching2026/wiki/T1W7-Classes-and-Objects)
