@@ -12,7 +12,7 @@ We will look at Classes and Objects over two weeks.
 
 [Chapter 17](https://runestone.academy/ns/books/published/netnz_thinkcspy_winter26/ClassesBasics/Objectorientedprogramming.html) of Runestone has a reasonable introduction to this topic.
 
-I have [made an example that shows how a car class can be used to store data](https://www.pythonanywhere.com/user/tstorr/shares/05d754343cb74ea687d834ff5674133a/), including the use of setter and getter methods.
+I have [made a question with an example that shows how a car class can be used to store data and gets you to modify it as outlined below](), including the use of setter and getter methods.
 
 Using this repl as a guide:
 1. Create a person class that includes at least five fields (variables), setter and getter methods.
