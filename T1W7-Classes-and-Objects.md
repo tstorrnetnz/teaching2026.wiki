@@ -14,7 +14,9 @@ We will look at Classes and Objects over two weeks.
 
 I have [made a question with an example that shows how a car class can be used to store data and gets you to modify it as outlined below](), including the use of setter and getter methods.
 
-Using this repl as a guide:
+[Cars and Classes Files](https://drive.google.com/drive/folders/1ZF0QUEZXu8OEytOaLSeNqggF7jTp9Jez?usp=sharing)
+
+Using these files as a guide:
 1. Create a person class that includes at least five fields (variables), setter and getter methods.
 1. Create three instances (people). Use the setter and getter methods to change the values in your people.
 1. Repeat this for books - have at least five books and include the relevant details. Change the values of some of the books.
