@@ -21,6 +21,7 @@ Tutorial URL [https://www.youtube.com/watch?v=AKQ3XEDI9Mw](https://www.youtube.c
 **Setup to use SQLAlchemy in VS Code**
 
 1. Create a new visual studio code workspace called People.
+1. Ensure you have installed the visual Studio Code Python extension
 1. In the shell for the project type `pip install sqlalchemy` and press enter - the shell should be next to the console.
 1. Click on the packages icon in repl.it, search for sqlalchemy and install it
 
