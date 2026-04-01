@@ -20,7 +20,7 @@ To get started in SQLAlchemy, follow this tutorial, but with the following notes
 Tutorial URL [https://www.youtube.com/watch?v=AKQ3XEDI9Mw](https://www.youtube.com/watch?v=AKQ3XEDI9Mw)
 **Setup to use SQLAlchemy in VS Code**
 
-1. Create a new repl python project.
+1. Create a new visual studio code workspace called People.
 1. In the shell for the project type `pip install sqlalchemy` and press enter - the shell should be next to the console.
 1. Click on the packages icon in repl.it, search for sqlalchemy and install it
 
