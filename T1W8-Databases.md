@@ -39,7 +39,7 @@ A few changes to the code - the imports should look like below
 
 Watch out for indentation in the People class.
 
-Using Pythonanywhere, make sure you create a separate folder for the program
+Using VSC, make sure you create a separate folder for the program
 
 You will need to delete the database file between each run of the program.
 
