@@ -45,7 +45,7 @@ You will need to delete the database file between each run of the program.
 
 After you have run the program, look for the database file in folder.
 
-[My completed tutorial can be found here.](https://www.pythonanywhere.com/user/tstorr/shares/4c05d400d56b4c2090333cca528ceb65/)
+[My completed tutorial can be found here.](https://github.com/tstorrnetnz/teaching2026/blob/main/peopleandthings.py)
 
 ## Documentation
 
