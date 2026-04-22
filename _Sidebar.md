@@ -22,7 +22,7 @@
 
 ## Project
 
-[Project Introduction](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Introduction)
+[Project Introduction](https://github.com/tstorrnetnz/teaching2026/wiki/Project-Introduction)
 
 ### Project Tools
 
