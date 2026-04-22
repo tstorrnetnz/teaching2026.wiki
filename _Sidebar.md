@@ -19,3 +19,19 @@
 [T1W8 Databases](https://github.com/tstorrnetnz/teaching2026/wiki/T1W8-Databases)
 
 [T2W1 Python Flask](https://github.com/tstorrnetnz/teaching2026/wiki/T2W1-Python-Flask)
+
+## Project
+
+[Project Introduction](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Introduction)
+
+### Project Tools
+
+[Kanban Boards](https://github.com/tstorrnetnz/teaching2025/wiki/Kanban-Boards)
+
+[Github](https://github.com/tstorrnetnz/teaching2025/wiki/Github)
+
+[Example Project Log](https://github.com/tstorrnetnz/teaching2025/wiki/Example-Project-Log)
+
+[Project Checklist](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Checklist)
+
+### Project Techniques (useful Python things)
