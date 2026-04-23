@@ -32,7 +32,7 @@ To do this you must have first completed both the Python Flask tutorial and the 
 
 Rather than giving individual steps, your task is to create a new project in VSC that combines the best of the Flask tutorial and the SQLAlchemy tutorial. The data will be about 5 people and the things they own. [The data can be found in this file.](https://github.com/tstorrnetnz/teaching2023/blob/main/resources/Data%20for%20flask-sqlalcemy%20exercise.txt)
 
-Your Repl needs:
+Your new program needs:
 
     A database created using SQLAlchemy, the tables need to be people and things.
     The program needs to check if the database already exists - [this Repl](https://replit.com/@trevorstorr/sqlalchemytestmodified) is an example of how to do that. The comments at the top explain it.
