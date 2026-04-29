@@ -11,7 +11,7 @@ The project is assessed using 2 internally assessed Achievement Standards:
 
 The due date for the project is **Friday 11 September 2026**.
 
-The assessment can be found [can be found here.](https://github.com/tstorrnetnz/teaching2026/blob/main/DTHM_3_7A_3_8A_2025_student%20version.pdf)
+The assessment can be found [can be found here.](https://github.com/tstorrnetnz/teaching2026/blob/main/DTHM_3_7A_3_8A_2026_student%20version.pdf)
 
 
 ## Learning Aim: Choose a suitable project for your assessment
