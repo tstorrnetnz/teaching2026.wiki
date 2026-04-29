@@ -43,4 +43,4 @@ In my experience, poor project ideas tend to be ones that are too complex, or wi
 
 Sketch some GUI's (on paper) and include them as images in your brief.
 
-Write (copy) an introduction to your project into the [class discussion under the general section.](https://github.com/tstorrnetnz/teaching2025/discussions/categories/general)
+Write (copy) an introduction to your project into the [class discussion under the ideas section.](https://github.com/tstorrnetnz/teaching2026/discussions/new?category=ideas)
