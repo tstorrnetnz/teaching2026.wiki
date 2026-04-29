@@ -35,3 +35,5 @@
 [Project Checklist](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Checklist)
 
 ### Project Techniques (useful Python things)
+
+[Adding, editing and storing images](https://github.com/tstorrnetnz/teaching2026/wiki/Adding,-editing-and-storing-images-using-Python-Flask)
