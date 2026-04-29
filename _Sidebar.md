@@ -37,3 +37,4 @@
 ### Project Techniques (useful Python things)
 
 [Adding, editing and storing images](https://github.com/tstorrnetnz/teaching2026/wiki/Adding,-editing-and-storing-images-using-Python-Flask)
+[Databases - one-to-many relationships](https://github.com/tstorrnetnz/teaching2026/wiki/Databases-%E2%80%90-One%E2%80%90to%E2%80%90many-relationships)
