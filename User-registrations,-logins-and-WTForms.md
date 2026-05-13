@@ -21,7 +21,7 @@ Fortunately Python Flask can handle this relatively easily (in combination with 
 No single tutorial seems to cover exactly what we need, and no more. 
 
 
-The code and repl here:[Github branch of WTForms user accounts](https://github.com/tstorrnetnz/teaching2025/tree/User-accounts-WTForms) and  [Repl WTFormsUserAccountDemo](https://replit.com/@trevorstorr/WTFormsUserAccountDemo) are my attempts at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". The code from the youtube tutorial can It works quite well!
+The code and repl here:[Github branch of WTForms user accounts](https://github.com/tstorrnetnz/teaching2025/tree/User-accounts-WTForms) is my attempt at combining this youtube tutorial: [ Python Flask Authentication Tutorial - Learn Flask Login ](https://www.youtube.com/watch?v=71EU8gnZqZQ) with our previous work on "pizzas/people and things". The code from the youtube tutorial can It works quite well!
 
 You may also need to ensure the modules below are in your Python setup by importing them using pip:
 
