@@ -2,6 +2,8 @@ It is very likely that your stakeholders will want to view your web site on a ra
 
 Below are two screenshots of how responsive design changes the layout depending on screen size.
 
+For a bonus, ask your stakeholder if they are going to look at the web site on both mobile and laptop screens - then make the change - you have now shown modification after stakeholder consultation which helps move you up to a M!
+
 
 <img width="1188" height="501" alt="Screenshot from 2026-06-11 10-28-40" src="https://github.com/user-attachments/assets/026b24e2-5baa-471e-9c0f-6d39eec619ad" />
 <img width="594" height="889" alt="Screenshot from 2026-06-11 10-28-12" src="https://github.com/user-attachments/assets/adc41920-2814-436f-a78d-4d1cafdd5322" />
