@@ -43,3 +43,5 @@
 [Capturing User input using WTForms](https://github.com/tstorrnetnz/teaching2026/wiki/Capturing-User-input-using-WTForms)
 
 [User registrations, logins and WTForms](https://github.com/tstorrnetnz/teaching2026/wiki/User-registrations,-logins-and-WTForms)
+
+[Responsive Design](https://github.com/tstorrnetnz/teaching2026/wiki/Responsive-Design)
