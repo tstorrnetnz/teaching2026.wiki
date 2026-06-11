@@ -44,4 +44,4 @@
 
 [User registrations, logins and WTForms](https://github.com/tstorrnetnz/teaching2026/wiki/User-registrations,-logins-and-WTForms)
 
-[Responsive Design & side nav](https://github.com/tstorrnetnz/teaching2026/wiki/Responsive-Design)
+[Responsive Design & side nav](https://github.com/tstorrnetnz/teaching2026/wiki/Responsive-Design-and-side-nav)
