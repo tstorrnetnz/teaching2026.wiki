@@ -1,0 +1,34 @@
+# People and Things
+
+[People and Things Github branch](https://github.com/tstorrnetnz/teaching2025/tree/database-check-if-exists-edit-delete-db-entries)
+
+The replit code has comments to help you understand what has been done, and how the code works. Some methods that you will find useful are:
+* edit_person - shows an example of redirecting to another page based on an if statement
+* update - shows how to update a record using SQLAlchemy, and also delete a record.
+
+This is an example of using Flask and SQLAlchemy of some of the skills that you will need for your project.
+**It is not an example project!**
+
+It demonstrates some very useful techniques:
+* Checking if the database exists
+* Creating people objects (from the people class) and adding them to the database using SQLAlchemy
+* The ability to edit a person once they have been created - by using a custom url for the person being created
+* The ability to delete a person
+
+What has not been done (but should be OK to do):
+* Same for thing objects as people
+* Change the relationships between people and things
+* Validation of any data that is entered
+* Use of any images in the database
+
+![Screenshot from 2023-06-21 11-23-54](https://github.com/tstorrnetnz/teaching2023/assets/17152303/467a99d7-ff68-4126-b192-a6932e2d6e3f)
+
+Selecting which person to edit.
+
+![Screenshot from 2023-06-21 11-24-29](https://github.com/tstorrnetnz/teaching2023/assets/17152303/fc8855ad-0d4d-4140-a35e-9339281601bf)
+
+The correct person is selected and details retrieved from the database. Any edited values will be saved (or the person deleted).
+
+![Screenshot from 2023-06-21 11-25-04](https://github.com/tstorrnetnz/teaching2023/assets/17152303/cc02a030-49b3-4967-b5c0-93c6cf4f00ba)
+
+Displays a list of the people, to confirm the details have been changed.
