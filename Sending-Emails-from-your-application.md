@@ -1,8 +1,8 @@
-**Yes, it is still possible**, but with one major requirement: **you can no longer use your normal Gmail account password**.
+**This requires a personal - NOT SCHOOL - gmail account**, with one major requirement: **you cannot use your normal Gmail account password for authenticating your Python code to your Gmail account - see below**.
 
 Google permanently disabled the "Less Secure Apps" setting. If you try to log into Gmail's SMTP server using your standard account password, Google will block the attempt and throw an authentication error (`SMTPAuthenticationError`).
 
-To send emails via Python today, you must use a **16-character Google App Password** instead.
+To send emails via Python, you must use a **16-character Google App Password** instead.
 
 ---
 
