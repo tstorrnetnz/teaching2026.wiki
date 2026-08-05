@@ -48,3 +48,6 @@
 [Responsive Design & side nav](https://github.com/tstorrnetnz/teaching2026/wiki/Responsive-Design-and-side-nav)
 
 [Sending Emails from your Application](https://github.com/tstorrnetnz/teaching2026/wiki/Sending-Emails-from-your-application)
+
+### Externals
+[91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
