@@ -56,4 +56,6 @@
 
 [91908 Big Data Revision Notes](https://github.com/tstorrnetnz/teaching2025/wiki/AS91908:-Big-Data-Revision-Notes)
 
+[91908 Formal Languages Revision Notes](https://github.com/tstorrnetnz/teaching2026/wiki/91908-Formal-Languages-Revision-Notes)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
