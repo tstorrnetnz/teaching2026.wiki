@@ -6,6 +6,7 @@
 ## Part 1: Context Scenarios
 
 ### Scenario 1: Wildfire & Environmental Sensing (Te Waipounamu Network)
+<img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQfiHnkBpgZtzN7WK3_CAR4IPPm1XoaPctzK_pFOo0WZkJoDL94XHKstr3FbNyKYYEEwLMbZcMX1lfTzjQ" alt="Satellite wildfire monitoring" width="450" />
 
 * **Context:** Fire and Emergency NZ (FENZ), regional councils, and NIWA operate an environmental monitoring network across Te Waipounamu (the South Island). The system covers bushland, conservation estates, and rural agricultural zones.
 * **Purpose:** The primary objective is to detect rural wildfire ignitions, predict real-time fire spread based on atmospheric conditions, and update long-term regional fire danger ratings.
@@ -20,6 +21,8 @@
 
 ### Scenario 2: Smart Card Ticketing & Urban Mobility (Metlink / AT Hop Network)
 
+<img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcT0R8NyZhrzGbqmIAK5BBPs7xSWrQZTaRxKNGrk8mIJn3F3IUmovCtkQOi7J6NeQ0AIIEpB9eS4qRGpxU4" alt="Public transport validator terminal" width="300" />
+
 * **Context:** A regional public transport authority operates an integrated ticketing and transit monitoring system across metropolitan bus, suburban rail, and harbor ferry networks.
 * **Purpose:** The system manages passenger fare collection, updates real-time passenger information displays at stops and in mobile apps, and provides travel pattern data for transport network planning.
 * **Rationale:** Manual ticket counting and static timetables cannot handle dynamic passenger volumes or reflect real-world traffic delays. Continuous tracking of card taps and vehicle movements is required to keep passenger information accurate and allocate transit resources effectively.
@@ -33,6 +36,8 @@
 
 ### Scenario 3: Precision Agriculture & Dairy Operations
 
+<img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQbA9TaAA7LSvN_ULE2msao2xJGxdumvvg1v2Ny8Fkwm7XCUykhIWwrlGCPYbVhKnL98BgqKFkD5hf7Gy4" alt="Dairy cow with smart ear tag" width="400" />
+
 * **Context:** A national dairy cooperative operates an automated livestock and pasture management system across 1,100 commercial farms comprising 800,000 dairy cows.
 * **Purpose:** The system monitors individual animal health, automates feed allocation during milking, and measures pasture growth to optimize farm productivity and animal welfare.
 * **Rationale:** Manual inspection of individual cows and pastures across large herds is labor-intensive and often detects health issues only after physical symptoms appear. Automated, continuous telemetry enables early intervention and precise resource management.
@@ -45,6 +50,8 @@
 ---
 
 ### Scenario 4: National E-Commerce & Retail Personalization
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR1t0GSCXuHxrStOGFirvhQHfEuT9QCfFt6SsgNUSj_pU1T8AzgNEndaaXQe0eboadQitz-we7w8KTcWBM" alt="E-commerce clickstream diagram" width="400" />
 
 * **Context:** A national omnichannel retailer operates a high-traffic e-commerce platform linked to 90 physical department stores and 4 regional distribution fulfillment centers.
 * **Purpose:** The system dynamically adjusts web search results, serves personalized product recommendations, manages real-time inventory synchronization across physical and digital storefronts, and optimizes restocking schedules.
