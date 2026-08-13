@@ -50,7 +50,6 @@
 [Sending Emails from your Application](https://github.com/tstorrnetnz/teaching2026/wiki/Sending-Emails-from-your-application)
 
 ### Externals
-[91908 - Complexity and Tractability](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91908-complexity-and-tractability)
 
 [91908 Big Data Revision Notes](https://github.com/tstorrnetnz/teaching2025/wiki/AS91908:-Big-Data-Revision-Notes)
 
