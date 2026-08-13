@@ -55,4 +55,6 @@
 
 [91908 Big Data Scenarios](https://github.com/tstorrnetnz/teaching2026/wiki/Big-Data-Teaching-Scenarios)
 
+[91908 Big Data Scenario infographics for the 3V's](https://github.com/tstorrnetnz/teaching2026/wiki/3-V's-Infographics)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
