@@ -52,10 +52,8 @@
 ### Externals
 [91908 - Complexity and Tractability](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91908-complexity-and-tractability)
 
-[91908 - Complexity and Tractability Revision Notes](https://github.com/tstorrnetnz/teaching2026/wiki/AS91908:-Complexity-&-Tractability-Revision-Notes)
-
 [91908 Big Data Revision Notes](https://github.com/tstorrnetnz/teaching2025/wiki/AS91908:-Big-Data-Revision-Notes)
 
-[91908 Formal Languages Revision Notes](https://github.com/tstorrnetnz/teaching2026/wiki/91908-Formal-Languages-Revision-Notes)
+[91908 Big Data Scenarios](https://github.com/tstorrnetnz/teaching2026/wiki/Big-Data-Teaching-Scenarios)
 
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
