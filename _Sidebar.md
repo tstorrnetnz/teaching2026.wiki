@@ -57,4 +57,6 @@
 
 [91908 Big Data Scenario infographics for the 3V's](https://github.com/tstorrnetnz/teaching2026/wiki/3-V's-Infographics)
 
+[91908 Generating, Collecting, Storing, Processing, and Analysing Big Data](github.com/tstorrnetnz/teaching2026/wiki/Big-Data:-Generating,-Collecting,-Storing,-Processing,-and-Analysing-Big-Data)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
