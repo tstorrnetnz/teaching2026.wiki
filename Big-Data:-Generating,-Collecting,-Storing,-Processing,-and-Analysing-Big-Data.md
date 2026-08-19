@@ -1,5 +1,5 @@
-# NZQA AS91908 (DT 3.9): Big Data Revision Notes
-## Part 2: Generating, Collecting, Storing, Processing, and Analysing Big Data
+# 91908 Generating, Collecting, Storing, Processing, and Analysing Big Data
+## Generating, Collecting, Storing, Processing, and Analysing Big Data
 
 ---
 
