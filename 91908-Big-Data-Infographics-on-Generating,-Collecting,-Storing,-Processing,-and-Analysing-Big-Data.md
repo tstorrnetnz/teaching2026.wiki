@@ -1,3 +1,7 @@
 Generating Big Data
 
-![Generating Big Data](https://github.com/tstorrnetnz/teaching2026/blob/main/enviro%20-%20data%20gen.png)
+
+<img width="1376" height="768" alt="enviro - data gen(1)" src="https://github.com/user-attachments/assets/f357bf49-7886-475d-abdf-4cff13ae9f02" />
+
+Storing Big Data
+
