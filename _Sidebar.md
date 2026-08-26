@@ -65,4 +65,6 @@
 
 [91908 Big Data Infographic on Interpreting and Representing Big Data](https://github.com/tstorrnetnz/teaching2026/wiki/91908-Infographic-on-Interpretation,-Representation-&-Visualisation-of-Big-Data)
 
+[91908 Big Data Student Activities #1](https://github.com/tstorrnetnz/teaching2026/wiki/Big-Data-wildfire-student-activities-%231)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
