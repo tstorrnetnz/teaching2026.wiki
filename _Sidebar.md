@@ -61,4 +61,6 @@
 
 [91908 Big Data Infographics on Generating, Collecting, Storing, Processing, and Analysing Big Data](https://github.com/tstorrnetnz/teaching2026/wiki/91908-Big-Data-Infographics-on-Generating,-Collecting,-Storing,-Processing,-and-Analysing-Big-Data)
 
+[91908 Big Data Infographic on Interpreting and Representing Big Data](https://github.com/tstorrnetnz/teaching2026/wiki/91908-Big-Data-Interpretation,-Representation-&-Visualisation)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
