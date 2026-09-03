@@ -17,6 +17,7 @@ The NIWA Fire Weather site relies on automated, high-density data ingestion acro
   * **DMC / DC (Duff Moisture Code & Drought Code):** Reflects moisture deep in organic soil layers.
   * **BUI (Buildup Index):** Total amount of fuel available for combustion.
   * **ISI (Initial Spread Index):** Expected rate of fire spread based on wind and fine fuel moisture.
+<img width="1293" height="909" alt="Screenshot from 2026-09-04 11-34-57" src="https://github.com/user-attachments/assets/c8ad1349-b6f3-4c8e-87f4-ebdbb399bc1d" />
 
 ---
 
@@ -38,6 +39,11 @@ Raw numbers (`Temp: 31.2°C`, `Wind: 45 km/h`, `RH: 18%`) are difficult for huma
 * **Visual Encoding:** FWI values are mapped directly to a 5-tier color scale (**Low [Green]**, **Moderate [Yellow]**, **High [Orange]**, **Very High [Red]**, **Extreme [Purple]**).
 * **NCEA Insight:** This abstracts complex mathematical models into an instant visual signal for public safety and fire permit controllers (e.g., Fire and Emergency NZ).
 
+<img width="1255" height="545" alt="Screenshot from 2026-09-04 11-35-36" src="https://github.com/user-attachments/assets/af8818b4-b786-4a98-8420-ab62e62734cb" />
+
+<img width="1373" height="952" alt="Screenshot from 2026-09-04 11-36-13" src="https://github.com/user-attachments/assets/aa2d7f97-e9a2-4e52-8c8b-e2ff4c307dbf" />
+
+
 ### B. Geographic & Spatial Visualization
 * **Interactive Map Layer:** Displays regional weather stations across Mid-South Canterbury overlaid on top of terrain maps.
 * **Spatial Interpolation:** Users can view heatmaps showing how fire danger shifts across microclimates (e.g., comparing coastal Timaru to inland high-country Mackenzie Basin).
@@ -45,6 +51,7 @@ Raw numbers (`Temp: 31.2°C`, `Wind: 45 km/h`, `RH: 18%`) are difficult for huma
 ### C. Time-Series & Trend Visualizations
 * **Line Graphs & Dual-Axis Plots:** Plots today's live readings against **Historical Normals (30-year averages)** and **All-Time Record Extremes**.
 * **NCEA Insight:** This allows analysts to conduct **Exploratory Data Analysis (EDA)**—instantly spotting anomalies (e.g., *"Is Canterbury drier this November than the 30-year average?"*).
+<img width="1344" height="670" alt="Screenshot from 2026-09-04 11-36-34" src="https://github.com/user-attachments/assets/828ead65-676b-42c8-9044-999fd1858442" />
 
 ---
 
