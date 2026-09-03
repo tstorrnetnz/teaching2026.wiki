@@ -67,4 +67,6 @@
 
 [91908 Big Data Student Activities #1](https://github.com/tstorrnetnz/teaching2026/wiki/Big-Data-wildfire-student-activities-%231)
 
+[91908 Big Data: NIWA Fire Dashboard example](https://github.com/tstorrnetnz/teaching2026/wiki/NIWA-Fire-Weather-Example)
+
 [91909 - Reflection on your Project](https://github.com/tstorrnetnz/teaching2026/wiki/Introduction-to-Externals#91909-project)
