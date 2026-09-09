@@ -34,6 +34,8 @@
 
 [Project Checklist](https://github.com/tstorrnetnz/teaching2025/wiki/Project-Checklist)
 
+[Project Screencasts/Videos[(https://github.com/tstorrnetnz/teaching2026/wiki/Project-Screencasts-Videos)
+
 ### Project Techniques (useful Python things)
 [People and Things example - check if the Db exists,editing and deleting database entries](https://github.com/tstorrnetnz/teaching2026/wiki/People-and-Things-example)
 
