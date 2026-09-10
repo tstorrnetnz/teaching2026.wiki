@@ -39,9 +39,9 @@ Raw numbers (`Temp: 31.2°C`, `Wind: 45 km/h`, `RH: 18%`) are difficult for huma
 * **Visual Encoding:** FWI values are mapped directly to a 5-tier color scale (**Low [Green]**, **Moderate [Yellow]**, **High [Orange]**, **Very High [Red]**, **Extreme [Purple]**).
 * **NCEA Insight:** This abstracts complex mathematical models into an instant visual signal for public safety and fire permit controllers (e.g., Fire and Emergency NZ).
 
-<img width="1255" height="545" alt="Screenshot from 2026-09-04 11-35-36" src="https://github.com/user-attachments/assets/af8818b4-b786-4a98-8420-ab62e62734cb" />
+<img width="1255" height="500" alt="Screenshot from 2026-09-04 11-35-36" src="https://github.com/user-attachments/assets/af8818b4-b786-4a98-8420-ab62e62734cb" />
 
-<img width="1373" height="952" alt="Screenshot from 2026-09-04 11-36-13" src="https://github.com/user-attachments/assets/aa2d7f97-e9a2-4e52-8c8b-e2ff4c307dbf" />
+<img width="1373" height="800" alt="Screenshot from 2026-09-04 11-36-13" src="https://github.com/user-attachments/assets/aa2d7f97-e9a2-4e52-8c8b-e2ff4c307dbf" />
 
 
 ### B. Geographic & Spatial Visualization
@@ -51,7 +51,7 @@ Raw numbers (`Temp: 31.2°C`, `Wind: 45 km/h`, `RH: 18%`) are difficult for huma
 ### C. Time-Series & Trend Visualizations
 * **Line Graphs & Dual-Axis Plots:** Plots today's live readings against **Historical Normals (30-year averages)** and **All-Time Record Extremes**.
 * **NCEA Insight:** This allows analysts to conduct **Exploratory Data Analysis (EDA)**—instantly spotting anomalies (e.g., *"Is Canterbury drier this November than the 30-year average?"*).
-<img width="1344" height="670" alt="Screenshot from 2026-09-04 11-36-34" src="https://github.com/user-attachments/assets/828ead65-676b-42c8-9044-999fd1858442" />
+<img width="1344" height="500" alt="Screenshot from 2026-09-04 11-36-34" src="https://github.com/user-attachments/assets/828ead65-676b-42c8-9044-999fd1858442" />
 
 ---
 
