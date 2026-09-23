@@ -10,10 +10,12 @@ External Exam 91908 & 91909 Tuesday 10 November (Afternoon session)
 
 ## Introduction
 
-For this assessment you need three images - to be provided to your school beforehand:
+In years, for this assessment you needed three images - to be provided to your school beforehand:
 * An image of your development process (Kanban board or github commits summary)
 * An image of some sample code
 * An image of you programme GUI (or output if non-gui based)
+
+**These images are not required in 2026**
 
 The past papers give a good guide to what is expected in the assessment. Some tips are below:
 
@@ -32,14 +34,14 @@ The development process includes:
 Tools include:
 * Github Kanban board
 * Github code repository
-* Replit
-* Any other programme
+* Visual Studio Code
+* Any other programme eg Python Streamlit
 
 Techniques include:
-* Using csv file storage or serialization or hashmaps
+* Using databases/flask
 * Making objects and classes
 * Error correction
-* Using the GUI editor
+* Designing the HTML pages
 ## Possible questions
 The questions have previously asked:
 * For a brief description of your outcome and what it's purpose/function is
